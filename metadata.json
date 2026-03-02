@@ -1,0 +1,9 @@
+{
+  "name": "ScholarStream Pro",
+  "description": "The ultimate AI academic companion for students. Research with real-time Google Search grounding, analyze PDFs in the Academic Lab, and master topics with interactive games and a live voice tutor.",
+  "version": "1.0.0",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
